@@ -13,9 +13,11 @@ var style_DucatdAquitnia_11 = function(feature, resolution){
     var labelFill = "#323232";
     var bufferColor = "";
     var bufferWidth = 0;
-    var textAlign = "left";
+    var textAlign = 'center';
     var offsetX = 0;
     var offsetY = 0;
+    var overflow = false;
+    var repeat = 0;
     var placement = 'point';
     if ("" !== null && resolution > 0 && resolution < 840) {
         labelText = String("");
@@ -24,7 +26,7 @@ var style_DucatdAquitnia_11 = function(feature, resolution){
         stroke: new ol.style.Stroke({color: 'rgba(35,35,35,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(255,90,84,0.7490196078431373)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
-                              bufferWidth)
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
 
     return style;

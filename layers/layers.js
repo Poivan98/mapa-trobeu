@@ -9,7 +9,7 @@ var wms_layers = [];
             
             
             source: new ol.source.XYZ({
-            attributions: '&nbsp;&middot; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap contributors, CC-BY-SA</a>',
+            attributions: '<a href="http://www.openstreetmap.org/copyright">OpenStreetMap contributors, CC-BY-SA</a>',
                 url: 'http://a.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png'
             })
         });
@@ -20,7 +20,7 @@ var wms_layers = [];
             
             
             source: new ol.source.XYZ({
-            attributions: '&nbsp;&middot; <a href="https://wiki.openstreetmap.org/wiki/Esri">Terms & Feedback</a>',
+            attributions: '<a href="https://wiki.openstreetmap.org/wiki/Esri">Terms & Feedback</a>',
                 url: 'https://clarity.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
             })
         });
@@ -166,40 +166,132 @@ var lyr_DucatdAquitnia_11 = new ol.layer.Vector({
                 interactive: true,
                 title: '<img src="styles/legend/DucatdAquitnia_11.png" /> Ducat d\'Aquitània'
             });
-var format_TopnimsdelaCoronadArag_12 = new ol.format.GeoJSON();
-var features_TopnimsdelaCoronadArag_12 = format_TopnimsdelaCoronadArag_12.readFeatures(json_TopnimsdelaCoronadArag_12, 
+var format_Trobadors1300_12 = new ol.format.GeoJSON();
+var features_Trobadors1300_12 = format_Trobadors1300_12.readFeatures(json_Trobadors1300_12, 
             {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
-var jsonSource_TopnimsdelaCoronadArag_12 = new ol.source.Vector({
+var jsonSource_Trobadors1300_12 = new ol.source.Vector({
     attributions: ' ',
 });
-jsonSource_TopnimsdelaCoronadArag_12.addFeatures(features_TopnimsdelaCoronadArag_12);
-cluster_TopnimsdelaCoronadArag_12 = new ol.source.Cluster({
+jsonSource_Trobadors1300_12.addFeatures(features_Trobadors1300_12);
+cluster_Trobadors1300_12 = new ol.source.Cluster({
   distance: 30,
-  source: jsonSource_TopnimsdelaCoronadArag_12
+  source: jsonSource_Trobadors1300_12
 });
-var lyr_TopnimsdelaCoronadArag_12 = new ol.layer.Vector({
+var lyr_Trobadors1300_12 = new ol.layer.Vector({
                 declutter: false,
-                source:cluster_TopnimsdelaCoronadArag_12, 
-                style: style_TopnimsdelaCoronadArag_12,
+                source:cluster_Trobadors1300_12, 
+                style: style_Trobadors1300_12,
+                popuplayertitle: 'Trobadors 1300',
+                interactive: true,
+                title: '<img src="styles/legend/Trobadors1300_12.png" /> Trobadors 1300'
+            });
+var format_Trobadors1250_13 = new ol.format.GeoJSON();
+var features_Trobadors1250_13 = format_Trobadors1250_13.readFeatures(json_Trobadors1250_13, 
+            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
+var jsonSource_Trobadors1250_13 = new ol.source.Vector({
+    attributions: ' ',
+});
+jsonSource_Trobadors1250_13.addFeatures(features_Trobadors1250_13);
+cluster_Trobadors1250_13 = new ol.source.Cluster({
+  distance: 30,
+  source: jsonSource_Trobadors1250_13
+});
+var lyr_Trobadors1250_13 = new ol.layer.Vector({
+                declutter: false,
+                source:cluster_Trobadors1250_13, 
+                style: style_Trobadors1250_13,
+                popuplayertitle: 'Trobadors 1250',
+                interactive: true,
+                title: '<img src="styles/legend/Trobadors1250_13.png" /> Trobadors 1250'
+            });
+var format_Trobadors1200_14 = new ol.format.GeoJSON();
+var features_Trobadors1200_14 = format_Trobadors1200_14.readFeatures(json_Trobadors1200_14, 
+            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
+var jsonSource_Trobadors1200_14 = new ol.source.Vector({
+    attributions: ' ',
+});
+jsonSource_Trobadors1200_14.addFeatures(features_Trobadors1200_14);
+cluster_Trobadors1200_14 = new ol.source.Cluster({
+  distance: 30,
+  source: jsonSource_Trobadors1200_14
+});
+var lyr_Trobadors1200_14 = new ol.layer.Vector({
+                declutter: false,
+                source:cluster_Trobadors1200_14, 
+                style: style_Trobadors1200_14,
+                popuplayertitle: 'Trobadors 1200',
+                interactive: true,
+                title: '<img src="styles/legend/Trobadors1200_14.png" /> Trobadors 1200'
+            });
+var format_Trobadors1150_15 = new ol.format.GeoJSON();
+var features_Trobadors1150_15 = format_Trobadors1150_15.readFeatures(json_Trobadors1150_15, 
+            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
+var jsonSource_Trobadors1150_15 = new ol.source.Vector({
+    attributions: ' ',
+});
+jsonSource_Trobadors1150_15.addFeatures(features_Trobadors1150_15);
+cluster_Trobadors1150_15 = new ol.source.Cluster({
+  distance: 30,
+  source: jsonSource_Trobadors1150_15
+});
+var lyr_Trobadors1150_15 = new ol.layer.Vector({
+                declutter: false,
+                source:cluster_Trobadors1150_15, 
+                style: style_Trobadors1150_15,
+                popuplayertitle: 'Trobadors 1150',
+                interactive: true,
+                title: '<img src="styles/legend/Trobadors1150_15.png" /> Trobadors 1150'
+            });
+var format_TopnimsdelaCoronadArag_16 = new ol.format.GeoJSON();
+var features_TopnimsdelaCoronadArag_16 = format_TopnimsdelaCoronadArag_16.readFeatures(json_TopnimsdelaCoronadArag_16, 
+            {dataProjection: 'EPSG:4326', featureProjection: 'EPSG:3857'});
+var jsonSource_TopnimsdelaCoronadArag_16 = new ol.source.Vector({
+    attributions: ' ',
+});
+jsonSource_TopnimsdelaCoronadArag_16.addFeatures(features_TopnimsdelaCoronadArag_16);
+cluster_TopnimsdelaCoronadArag_16 = new ol.source.Cluster({
+  distance: 30,
+  source: jsonSource_TopnimsdelaCoronadArag_16
+});
+var lyr_TopnimsdelaCoronadArag_16 = new ol.layer.Vector({
+                declutter: false,
+                source:cluster_TopnimsdelaCoronadArag_16, 
+                style: style_TopnimsdelaCoronadArag_16,
                 popuplayertitle: 'Topònims de la Corona d\'Aragó',
                 interactive: true,
-                title: '<img src="styles/legend/TopnimsdelaCoronadArag_12.png" /> Topònims de la Corona d\'Aragó'
+                title: '<img src="styles/legend/TopnimsdelaCoronadArag_16.png" /> Topònims de la Corona d\'Aragó'
             });
 var group_Topnimscitats = new ol.layer.Group({
-                                layers: [lyr_TopnimsdelaCoronadArag_12,],
+                                layers: [lyr_TopnimsdelaCoronadArag_16,],
                                 fold: 'open',
                                 title: 'Topònims citats'});
+var group_Origendelstrobadors = new ol.layer.Group({
+                                layers: [lyr_Trobadors1300_12,lyr_Trobadors1250_13,lyr_Trobadors1200_14,lyr_Trobadors1150_15,],
+                                fold: 'open',
+                                title: 'Origen dels trobadors'});
+var group_Corts = new ol.layer.Group({
+                                layers: [],
+                                fold: 'close',
+                                title: 'Corts'});
+var group_Corts1300 = new ol.layer.Group({
+                                layers: [],
+                                fold: 'open',
+                                title: 'Corts 1300'});
 var group_Territoris1150 = new ol.layer.Group({
                                 layers: [lyr_Altresterritoris_5,lyr_DominisdelsTrencavell_6,lyr_readinflunciatolosana_7,lyr_ComtesdeTolosaivassalls_8,lyr_AltresaliatsdeBarcelona_9,lyr_ComtesdeBarcelonaivassalls_10,lyr_DucatdAquitnia_11,],
-                                fold: 'open',
+                                fold: 'close',
                                 title: 'Territoris 1150'});
+var group_Territoris = new ol.layer.Group({
+                                layers: [],
+                                fold: 'close',
+                                title: 'Territoris'});
 var group_Mapesbase = new ol.layer.Group({
                                 layers: [lyr_OSMHumanitarian_0,lyr_ESRIWorldImagery_1,lyr_ESRIShadedRelief_2,lyr_ESRIWorldHillshade_3,lyr_MarsioceansMarineRegions_4,],
                                 fold: 'open',
                                 title: 'Mapes base'});
 
-lyr_OSMHumanitarian_0.setVisible(false);lyr_ESRIWorldImagery_1.setVisible(false);lyr_ESRIShadedRelief_2.setVisible(true);lyr_ESRIWorldHillshade_3.setVisible(false);lyr_MarsioceansMarineRegions_4.setVisible(false);lyr_Altresterritoris_5.setVisible(true);lyr_DominisdelsTrencavell_6.setVisible(true);lyr_readinflunciatolosana_7.setVisible(true);lyr_ComtesdeTolosaivassalls_8.setVisible(true);lyr_AltresaliatsdeBarcelona_9.setVisible(true);lyr_ComtesdeBarcelonaivassalls_10.setVisible(true);lyr_DucatdAquitnia_11.setVisible(true);lyr_TopnimsdelaCoronadArag_12.setVisible(false);
-var layersList = [group_Mapesbase,group_Territoris1150,group_Topnimscitats];
+lyr_OSMHumanitarian_0.setVisible(false);lyr_ESRIWorldImagery_1.setVisible(false);lyr_ESRIShadedRelief_2.setVisible(true);lyr_ESRIWorldHillshade_3.setVisible(false);lyr_MarsioceansMarineRegions_4.setVisible(false);lyr_Altresterritoris_5.setVisible(true);lyr_DominisdelsTrencavell_6.setVisible(true);lyr_readinflunciatolosana_7.setVisible(true);lyr_ComtesdeTolosaivassalls_8.setVisible(true);lyr_AltresaliatsdeBarcelona_9.setVisible(true);lyr_ComtesdeBarcelonaivassalls_10.setVisible(true);lyr_DucatdAquitnia_11.setVisible(true);lyr_Trobadors1300_12.setVisible(false);lyr_Trobadors1250_13.setVisible(false);lyr_Trobadors1200_14.setVisible(false);lyr_Trobadors1150_15.setVisible(false);lyr_TopnimsdelaCoronadArag_16.setVisible(false);
+var layersList = [group_Mapesbase,group_Territoris1150,group_Origendelstrobadors,group_Topnimscitats];
 lyr_MarsioceansMarineRegions_4.set('fieldAliases', {'fid': 'fid', 'name': 'name', 'latitude': 'latitude', 'longitude': 'longitude', 'min_Y': 'min_Y', 'min_X': 'min_X', 'max_Y': 'max_Y', 'max_X': 'max_X', 'area_km2': 'area_km2', });
 lyr_Altresterritoris_5.set('fieldAliases', {'id': 'id', 'pk_uid': 'pk_uid', 'nom': 'nom', 'Nun_Aut': 'Nun_Aut', 'Color': 'Color', });
 lyr_DominisdelsTrencavell_6.set('fieldAliases', {'id': 'id', 'pk_uid': 'pk_uid', 'nom': 'nom', 'Nun_Aut': 'Nun_Aut', 'Color': 'Color', });
@@ -208,7 +300,11 @@ lyr_ComtesdeTolosaivassalls_8.set('fieldAliases', {'id': 'id', 'pk_uid': 'pk_uid
 lyr_AltresaliatsdeBarcelona_9.set('fieldAliases', {'id': 'id', 'pk_uid': 'pk_uid', 'nom': 'nom', 'Nun_Aut': 'Nun_Aut', 'Color': 'Color', });
 lyr_ComtesdeBarcelonaivassalls_10.set('fieldAliases', {'id': 'id', 'pk_uid': 'pk_uid', 'nom': 'nom', 'Nun_Aut': 'Nun_Aut', 'Color': 'Color', });
 lyr_DucatdAquitnia_11.set('fieldAliases', {'id': 'id', 'pk_uid': 'pk_uid', 'nom': 'nom', 'Nun_Aut': 'Nun_Aut', 'Color': 'Color', });
-lyr_TopnimsdelaCoronadArag_12.set('fieldAliases', {'fid': 'fid', 'id': 'id', 'Link': 'Link', 'link_1': 'link_1', 'Forma documentada': 'Forma documentada', 'Nom actual': 'Nom actual', 'Trobadors': 'Trobadors', 'Nom_mapa': 'Nom_mapa', });
+lyr_Trobadors1300_12.set('fieldAliases', {'pk_uid': 'pk_uid', 'pk_territo': 'pk_territo', 'Id_autor': 'Id_autor', 'Autor': 'Autor', 'BdT': 'BdT', 'Generació': 'Generació', 'Període_c': 'Període_c', 'Narpan DB': 'Narpan DB', 'topònims_': 'topònims_', 'Origen': 'Origen', 'Font': 'Font', 'Cort 1': 'Cort 1', 'cort_id_1': 'cort_id_1', 'Cort 2': 'Cort 2', 'cort_id_2': 'cort_id_2', 'Cort 3': 'Cort 3', 'cort_id_3': 'cort_id_3', 'Cort 4': 'Cort 4', 'cort_id_4': 'cort_id_4', 'Cort 5': 'Cort 5', 'cort_id_5': 'cort_id_5', 'top_nom_1': 'top_nom_1', 'top_geo_1': 'top_geo_1', 'top_nom_2': 'top_nom_2', 'top_geo_2': 'top_geo_2', 'top_nom_3': 'top_nom_3', 'top_geo_3': 'top_geo_3', 'top_nom_4': 'top_nom_4', 'top_geo_4': 'top_geo_4', 'top_nom_5': 'top_nom_5', 'top_geo_5': 'top_geo_5', 'Observ.': 'Observ.', });
+lyr_Trobadors1250_13.set('fieldAliases', {'pk_uid': 'pk_uid', 'pk_territo': 'pk_territo', 'Id_autor': 'Id_autor', 'Autor': 'Autor', 'BdT': 'BdT', 'Generació': 'Generació', 'Període_c': 'Període_c', 'Narpan DB': 'Narpan DB', 'topònims_': 'topònims_', 'Origen': 'Origen', 'Font': 'Font', 'Cort 1': 'Cort 1', 'cort_id_1': 'cort_id_1', 'Cort 2': 'Cort 2', 'cort_id_2': 'cort_id_2', 'Cort 3': 'Cort 3', 'cort_id_3': 'cort_id_3', 'Cort 4': 'Cort 4', 'cort_id_4': 'cort_id_4', 'Cort 5': 'Cort 5', 'cort_id_5': 'cort_id_5', 'top_nom_1': 'top_nom_1', 'top_geo_1': 'top_geo_1', 'top_nom_2': 'top_nom_2', 'top_geo_2': 'top_geo_2', 'top_nom_3': 'top_nom_3', 'top_geo_3': 'top_geo_3', 'top_nom_4': 'top_nom_4', 'top_geo_4': 'top_geo_4', 'top_nom_5': 'top_nom_5', 'top_geo_5': 'top_geo_5', 'Observ.': 'Observ.', });
+lyr_Trobadors1200_14.set('fieldAliases', {'pk_uid': 'pk_uid', 'pk_territo': 'pk_territo', 'Id_autor': 'Id_autor', 'Autor': 'Autor', 'BdT': 'BdT', 'Generació': 'Generació', 'Període_c': 'Període_c', 'Narpan DB': 'Narpan DB', 'topònims_': 'topònims_', 'Origen': 'Origen', 'Font': 'Font', 'Cort 1': 'Cort 1', 'cort_id_1': 'cort_id_1', 'Cort 2': 'Cort 2', 'cort_id_2': 'cort_id_2', 'Cort 3': 'Cort 3', 'cort_id_3': 'cort_id_3', 'Cort 4': 'Cort 4', 'cort_id_4': 'cort_id_4', 'Cort 5': 'Cort 5', 'cort_id_5': 'cort_id_5', 'top_nom_1': 'top_nom_1', 'top_geo_1': 'top_geo_1', 'top_nom_2': 'top_nom_2', 'top_geo_2': 'top_geo_2', 'top_nom_3': 'top_nom_3', 'top_geo_3': 'top_geo_3', 'top_nom_4': 'top_nom_4', 'top_geo_4': 'top_geo_4', 'top_nom_5': 'top_nom_5', 'top_geo_5': 'top_geo_5', 'Observ.': 'Observ.', });
+lyr_Trobadors1150_15.set('fieldAliases', {'pk_uid': 'pk_uid', 'pk_territo': 'pk_territo', 'Id_autor': 'Id_autor', 'Autor': 'Autor', 'BdT': 'BdT', 'Generació': 'Generació', 'Període_c': 'Període_c', 'Narpan DB': 'Narpan DB', 'topònims_': 'topònims_', 'Origen': 'Origen', 'Font': 'Font', 'Cort 1': 'Cort 1', 'cort_id_1': 'cort_id_1', 'Cort 2': 'Cort 2', 'cort_id_2': 'cort_id_2', 'Cort 3': 'Cort 3', 'cort_id_3': 'cort_id_3', 'Cort 4': 'Cort 4', 'cort_id_4': 'cort_id_4', 'Cort 5': 'Cort 5', 'cort_id_5': 'cort_id_5', 'top_nom_1': 'top_nom_1', 'top_geo_1': 'top_geo_1', 'top_nom_2': 'top_nom_2', 'top_geo_2': 'top_geo_2', 'top_nom_3': 'top_nom_3', 'top_geo_3': 'top_geo_3', 'top_nom_4': 'top_nom_4', 'top_geo_4': 'top_geo_4', 'top_nom_5': 'top_nom_5', 'top_geo_5': 'top_geo_5', 'Observ.': 'Observ.', });
+lyr_TopnimsdelaCoronadArag_16.set('fieldAliases', {'fid': 'fid', 'id': 'id', 'Link': 'Link', 'link_1': 'link_1', 'Forma documentada': 'Forma documentada', 'Nom actual': 'Nom actual', 'Trobadors': 'Trobadors', 'Nom_mapa': 'Nom_mapa', });
 lyr_MarsioceansMarineRegions_4.set('fieldImages', {'fid': '', 'name': '', 'latitude': '', 'longitude': '', 'min_Y': '', 'min_X': '', 'max_Y': '', 'max_X': '', 'area_km2': '', });
 lyr_Altresterritoris_5.set('fieldImages', {'id': 'TextEdit', 'pk_uid': 'TextEdit', 'nom': 'TextEdit', 'Nun_Aut': 'Range', 'Color': 'TextEdit', });
 lyr_DominisdelsTrencavell_6.set('fieldImages', {'id': 'TextEdit', 'pk_uid': 'TextEdit', 'nom': 'TextEdit', 'Nun_Aut': 'Range', 'Color': 'TextEdit', });
@@ -217,16 +313,24 @@ lyr_ComtesdeTolosaivassalls_8.set('fieldImages', {'id': 'TextEdit', 'pk_uid': 'T
 lyr_AltresaliatsdeBarcelona_9.set('fieldImages', {'id': 'TextEdit', 'pk_uid': 'TextEdit', 'nom': 'TextEdit', 'Nun_Aut': 'Range', 'Color': 'TextEdit', });
 lyr_ComtesdeBarcelonaivassalls_10.set('fieldImages', {'id': 'TextEdit', 'pk_uid': 'TextEdit', 'nom': 'TextEdit', 'Nun_Aut': 'Range', 'Color': 'TextEdit', });
 lyr_DucatdAquitnia_11.set('fieldImages', {'id': 'TextEdit', 'pk_uid': 'TextEdit', 'nom': 'TextEdit', 'Nun_Aut': 'Range', 'Color': 'TextEdit', });
-lyr_TopnimsdelaCoronadArag_12.set('fieldImages', {'fid': '', 'id': 'TextEdit', 'Link': 'Range', 'link_1': 'TextEdit', 'Forma documentada': 'TextEdit', 'Nom actual': 'TextEdit', 'Trobadors': 'TextEdit', 'Nom_mapa': 'TextEdit', });
+lyr_Trobadors1300_12.set('fieldImages', {'pk_uid': 'Range', 'pk_territo': 'TextEdit', 'Id_autor': 'TextEdit', 'Autor': 'TextEdit', 'BdT': 'TextEdit', 'Generació': 'TextEdit', 'Període_c': 'TextEdit', 'Narpan DB': 'TextEdit', 'topònims_': 'TextEdit', 'Origen': 'TextEdit', 'Font': 'TextEdit', 'Cort 1': 'TextEdit', 'cort_id_1': 'TextEdit', 'Cort 2': 'TextEdit', 'cort_id_2': 'TextEdit', 'Cort 3': 'TextEdit', 'cort_id_3': 'TextEdit', 'Cort 4': 'TextEdit', 'cort_id_4': 'TextEdit', 'Cort 5': 'TextEdit', 'cort_id_5': 'TextEdit', 'top_nom_1': 'TextEdit', 'top_geo_1': 'TextEdit', 'top_nom_2': 'TextEdit', 'top_geo_2': 'TextEdit', 'top_nom_3': 'TextEdit', 'top_geo_3': 'TextEdit', 'top_nom_4': 'TextEdit', 'top_geo_4': 'TextEdit', 'top_nom_5': 'TextEdit', 'top_geo_5': 'TextEdit', 'Observ.': 'TextEdit', });
+lyr_Trobadors1250_13.set('fieldImages', {'pk_uid': 'Range', 'pk_territo': 'TextEdit', 'Id_autor': 'TextEdit', 'Autor': 'TextEdit', 'BdT': 'TextEdit', 'Generació': 'TextEdit', 'Període_c': 'TextEdit', 'Narpan DB': 'TextEdit', 'topònims_': 'TextEdit', 'Origen': 'TextEdit', 'Font': 'TextEdit', 'Cort 1': 'TextEdit', 'cort_id_1': 'TextEdit', 'Cort 2': 'TextEdit', 'cort_id_2': 'TextEdit', 'Cort 3': 'TextEdit', 'cort_id_3': 'TextEdit', 'Cort 4': 'TextEdit', 'cort_id_4': 'TextEdit', 'Cort 5': 'TextEdit', 'cort_id_5': 'TextEdit', 'top_nom_1': 'TextEdit', 'top_geo_1': 'TextEdit', 'top_nom_2': 'TextEdit', 'top_geo_2': 'TextEdit', 'top_nom_3': 'TextEdit', 'top_geo_3': 'TextEdit', 'top_nom_4': 'TextEdit', 'top_geo_4': 'TextEdit', 'top_nom_5': 'TextEdit', 'top_geo_5': 'TextEdit', 'Observ.': 'TextEdit', });
+lyr_Trobadors1200_14.set('fieldImages', {'pk_uid': 'Range', 'pk_territo': 'TextEdit', 'Id_autor': 'TextEdit', 'Autor': 'TextEdit', 'BdT': 'TextEdit', 'Generació': 'TextEdit', 'Període_c': 'TextEdit', 'Narpan DB': 'TextEdit', 'topònims_': 'TextEdit', 'Origen': 'TextEdit', 'Font': 'TextEdit', 'Cort 1': 'TextEdit', 'cort_id_1': 'TextEdit', 'Cort 2': 'TextEdit', 'cort_id_2': 'TextEdit', 'Cort 3': 'TextEdit', 'cort_id_3': 'TextEdit', 'Cort 4': 'TextEdit', 'cort_id_4': 'TextEdit', 'Cort 5': 'TextEdit', 'cort_id_5': 'TextEdit', 'top_nom_1': 'TextEdit', 'top_geo_1': 'TextEdit', 'top_nom_2': 'TextEdit', 'top_geo_2': 'TextEdit', 'top_nom_3': 'TextEdit', 'top_geo_3': 'TextEdit', 'top_nom_4': 'TextEdit', 'top_geo_4': 'TextEdit', 'top_nom_5': 'TextEdit', 'top_geo_5': 'TextEdit', 'Observ.': 'TextEdit', });
+lyr_Trobadors1150_15.set('fieldImages', {'pk_uid': 'Range', 'pk_territo': 'TextEdit', 'Id_autor': 'TextEdit', 'Autor': 'TextEdit', 'BdT': 'TextEdit', 'Generació': 'TextEdit', 'Període_c': 'TextEdit', 'Narpan DB': 'TextEdit', 'topònims_': 'TextEdit', 'Origen': 'TextEdit', 'Font': 'TextEdit', 'Cort 1': 'TextEdit', 'cort_id_1': 'TextEdit', 'Cort 2': 'TextEdit', 'cort_id_2': 'TextEdit', 'Cort 3': 'TextEdit', 'cort_id_3': 'TextEdit', 'Cort 4': 'TextEdit', 'cort_id_4': 'TextEdit', 'Cort 5': 'TextEdit', 'cort_id_5': 'TextEdit', 'top_nom_1': 'TextEdit', 'top_geo_1': 'TextEdit', 'top_nom_2': 'TextEdit', 'top_geo_2': 'TextEdit', 'top_nom_3': 'TextEdit', 'top_geo_3': 'TextEdit', 'top_nom_4': 'TextEdit', 'top_geo_4': 'TextEdit', 'top_nom_5': 'TextEdit', 'top_geo_5': 'TextEdit', 'Observ.': 'TextEdit', });
+lyr_TopnimsdelaCoronadArag_16.set('fieldImages', {'fid': '', 'id': 'TextEdit', 'Link': 'Range', 'link_1': 'TextEdit', 'Forma documentada': 'TextEdit', 'Nom actual': 'TextEdit', 'Trobadors': 'TextEdit', 'Nom_mapa': 'TextEdit', });
 lyr_MarsioceansMarineRegions_4.set('fieldLabels', {'fid': 'no label', 'name': 'no label', 'latitude': 'no label', 'longitude': 'no label', 'min_Y': 'no label', 'min_X': 'no label', 'max_Y': 'no label', 'max_X': 'no label', 'area_km2': 'no label', });
-lyr_Altresterritoris_5.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'hidden field', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
+lyr_Altresterritoris_5.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'inline label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
 lyr_DominisdelsTrencavell_6.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'inline label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
 lyr_readinflunciatolosana_7.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'inline label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
 lyr_ComtesdeTolosaivassalls_8.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'header label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
 lyr_AltresaliatsdeBarcelona_9.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'inline label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
 lyr_ComtesdeBarcelonaivassalls_10.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'inline label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
-lyr_DucatdAquitnia_11.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'header label - visible with data', 'nom': 'inline label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
-lyr_TopnimsdelaCoronadArag_12.set('fieldLabels', {'fid': 'hidden field', 'id': 'hidden field', 'Link': 'hidden field', 'link_1': 'hidden field', 'Forma documentada': 'inline label - visible with data', 'Nom actual': 'inline label - visible with data', 'Trobadors': 'inline label - visible with data', 'Nom_mapa': 'hidden field', });
-lyr_TopnimsdelaCoronadArag_12.on('precompose', function(evt) {
+lyr_DucatdAquitnia_11.set('fieldLabels', {'id': 'hidden field', 'pk_uid': 'hidden field', 'nom': 'inline label - visible with data', 'Nun_Aut': 'hidden field', 'Color': 'hidden field', });
+lyr_Trobadors1300_12.set('fieldLabels', {'pk_uid': 'hidden field', 'pk_territo': 'hidden field', 'Id_autor': 'hidden field', 'Autor': 'inline label - visible with data', 'BdT': 'inline label - visible with data', 'Generació': 'inline label - visible with data', 'Període_c': 'hidden field', 'Narpan DB': 'inline label - visible with data', 'topònims_': 'hidden field', 'Origen': 'inline label - visible with data', 'Font': 'inline label - visible with data', 'Cort 1': 'inline label - visible with data', 'cort_id_1': 'hidden field', 'Cort 2': 'inline label - visible with data', 'cort_id_2': 'hidden field', 'Cort 3': 'inline label - visible with data', 'cort_id_3': 'hidden field', 'Cort 4': 'inline label - visible with data', 'cort_id_4': 'hidden field', 'Cort 5': 'inline label - visible with data', 'cort_id_5': 'hidden field', 'top_nom_1': 'hidden field', 'top_geo_1': 'hidden field', 'top_nom_2': 'hidden field', 'top_geo_2': 'hidden field', 'top_nom_3': 'hidden field', 'top_geo_3': 'hidden field', 'top_nom_4': 'hidden field', 'top_geo_4': 'hidden field', 'top_nom_5': 'hidden field', 'top_geo_5': 'hidden field', 'Observ.': 'inline label - visible with data', });
+lyr_Trobadors1250_13.set('fieldLabels', {'pk_uid': 'hidden field', 'pk_territo': 'hidden field', 'Id_autor': 'hidden field', 'Autor': 'inline label - visible with data', 'BdT': 'inline label - visible with data', 'Generació': 'inline label - visible with data', 'Període_c': 'hidden field', 'Narpan DB': 'inline label - visible with data', 'topònims_': 'hidden field', 'Origen': 'inline label - visible with data', 'Font': 'inline label - visible with data', 'Cort 1': 'inline label - visible with data', 'cort_id_1': 'hidden field', 'Cort 2': 'inline label - visible with data', 'cort_id_2': 'hidden field', 'Cort 3': 'inline label - visible with data', 'cort_id_3': 'hidden field', 'Cort 4': 'inline label - visible with data', 'cort_id_4': 'hidden field', 'Cort 5': 'inline label - visible with data', 'cort_id_5': 'hidden field', 'top_nom_1': 'hidden field', 'top_geo_1': 'hidden field', 'top_nom_2': 'hidden field', 'top_geo_2': 'hidden field', 'top_nom_3': 'hidden field', 'top_geo_3': 'hidden field', 'top_nom_4': 'hidden field', 'top_geo_4': 'hidden field', 'top_nom_5': 'hidden field', 'top_geo_5': 'hidden field', 'Observ.': 'inline label - visible with data', });
+lyr_Trobadors1200_14.set('fieldLabels', {'pk_uid': 'hidden field', 'pk_territo': 'hidden field', 'Id_autor': 'hidden field', 'Autor': 'inline label - visible with data', 'BdT': 'inline label - visible with data', 'Generació': 'inline label - visible with data', 'Període_c': 'hidden field', 'Narpan DB': 'inline label - visible with data', 'topònims_': 'hidden field', 'Origen': 'inline label - visible with data', 'Font': 'inline label - visible with data', 'Cort 1': 'inline label - visible with data', 'cort_id_1': 'hidden field', 'Cort 2': 'inline label - visible with data', 'cort_id_2': 'hidden field', 'Cort 3': 'inline label - visible with data', 'cort_id_3': 'hidden field', 'Cort 4': 'inline label - visible with data', 'cort_id_4': 'hidden field', 'Cort 5': 'inline label - visible with data', 'cort_id_5': 'hidden field', 'top_nom_1': 'hidden field', 'top_geo_1': 'hidden field', 'top_nom_2': 'hidden field', 'top_geo_2': 'hidden field', 'top_nom_3': 'hidden field', 'top_geo_3': 'hidden field', 'top_nom_4': 'hidden field', 'top_geo_4': 'hidden field', 'top_nom_5': 'hidden field', 'top_geo_5': 'hidden field', 'Observ.': 'inline label - visible with data', });
+lyr_Trobadors1150_15.set('fieldLabels', {'pk_uid': 'hidden field', 'pk_territo': 'hidden field', 'Id_autor': 'hidden field', 'Autor': 'inline label - visible with data', 'BdT': 'inline label - visible with data', 'Generació': 'inline label - visible with data', 'Període_c': 'hidden field', 'Narpan DB': 'inline label - visible with data', 'topònims_': 'hidden field', 'Origen': 'inline label - visible with data', 'Font': 'inline label - visible with data', 'Cort 1': 'inline label - visible with data', 'cort_id_1': 'hidden field', 'Cort 2': 'inline label - visible with data', 'cort_id_2': 'hidden field', 'Cort 3': 'inline label - visible with data', 'cort_id_3': 'hidden field', 'Cort 4': 'inline label - visible with data', 'cort_id_4': 'hidden field', 'Cort 5': 'inline label - visible with data', 'cort_id_5': 'hidden field', 'top_nom_1': 'hidden field', 'top_geo_1': 'hidden field', 'top_nom_2': 'hidden field', 'top_geo_2': 'hidden field', 'top_nom_3': 'hidden field', 'top_geo_3': 'hidden field', 'top_nom_4': 'hidden field', 'top_geo_4': 'hidden field', 'top_nom_5': 'hidden field', 'top_geo_5': 'hidden field', 'Observ.': 'inline label - visible with data', });
+lyr_TopnimsdelaCoronadArag_16.set('fieldLabels', {'fid': 'hidden field', 'id': 'hidden field', 'Link': 'hidden field', 'link_1': 'hidden field', 'Forma documentada': 'inline label - visible with data', 'Nom actual': 'inline label - visible with data', 'Trobadors': 'inline label - visible with data', 'Nom_mapa': 'hidden field', });
+lyr_TopnimsdelaCoronadArag_16.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
 });
