@@ -99,13 +99,13 @@ var style_Territoris1300_5 = function(feature, resolution){
     var labelFill = "#323232";
     var bufferColor = "#fafafa";
     var bufferWidth = 1.7999999999999998;
-    var textAlign = 'left';
-    var offsetX = 8;
-    var offsetY = 3;
+    var textAlign = 'center';
+    var offsetX = 0;
+    var offsetY = 0;
     var overflow = false;
     var repeat = 0;
     var placement = 'point';
-    if (feature.get("Nom") !== null && resolution > 560 && resolution < 1260) {
+    if (feature.get("Nom") !== null && resolution > 560 && resolution < 1540) {
         labelText = String(feature.get("Nom"));
     }
     
